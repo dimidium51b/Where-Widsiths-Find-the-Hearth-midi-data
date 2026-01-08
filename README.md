@@ -8,7 +8,7 @@ Here is the `README.md` (or `readme.txt`) for your GitHub repository. This docum
 # In Dimidium's Orbit: The MIDI DNA Repository
 
 
-## 🌌 Overview
+## Overview
 
 This repository contains the original MIDI data for **In Dimidium's Orbit**, an ambient music project dedicated to immersive, long-form celestial soundscapes. This project is managed under the **51_pegasi_b** initiative, which focuses on the technical distribution and promotion of human-composed ambient music.
 
@@ -19,7 +19,7 @@ The compositions in this repository are rendered using:
 * Detailed MIDI programming (no AI prompts or diffusion models).
 
 
-## 📂 Current Tracks
+## Current Tracks
 
 ### [Track 01] Lanthorn of Tellus
 
@@ -28,7 +28,7 @@ The compositions in this repository are rendered using:
 * **Description:** An immersive soundscape mimicking the rhythmic hum of a fleet’s approach to the planet Dimidium.
 * **Files:** `Lanthorn_of_Tellus_Main.mid`
 
-## 🛠 Usage & Community
+##  Usage & Community
 
 We invite you to:
 
